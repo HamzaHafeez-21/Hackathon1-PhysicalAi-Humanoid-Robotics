@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **I. Simplicity and Clarity**: Is the proposed solution the simplest possible? Is there any premature optimization or speculative functionality?
+- **II. Test-Driven Development**: Does the plan account for writing tests *before* implementation? Are all requirements mapped to test cases?
+- **III. Clear and Versioned APIs**: Are the boundaries (APIs) of this feature clearly defined? Is there a versioning strategy if this modifies an existing API?
+- **IV. Explicit Dependencies**: Are all new external or internal dependencies identified and justified?
+- **V. Continuous Integration and Delivery**: Does the plan include steps for automated testing and integration into the main branch?
 
 ## Project Structure
 

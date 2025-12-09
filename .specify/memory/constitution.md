@@ -1,55 +1,46 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: none → 1.0.0
+- Added sections: Core Principles, Development Workflow, Code Quality and Reviews, Governance
+- Removed sections: none
+- Templates requiring updates:
+  - ⚠ pending: .specify/templates/plan-template.md
+  - ⚠ pending: .specify/templates/spec-template.md
+  - ⚠ pending: .specify/templates/tasks-template.md
+- Follow-up TODOs:
+  - TODO(RATIFICATION_DATE): Confirm original project ratification date if different from the date of this file's creation.
+-->
+# Hackathon Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity and Clarity
+"You Aren't Gonna Need It" (YAGNI). All code must be as simple as possible while fulfilling requirements. Avoid premature optimization and speculative features. Code and architecture should be easy to understand and well-documented where complexity is unavoidable.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test-Driven Development (TDD)
+All new features and bug fixes must follow the Red-Green-Refactor cycle. A failing test must be written before the implementation begins. The test suite is the ultimate specification of the system's behavior.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clear and Versioned APIs
+Any boundary between components, services, or modules must be treated as a public API. These APIs must be clearly documented, and their evolution must follow semantic versioning (MAJOR.MINOR.PATCH) to communicate the scope of changes.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Explicit Dependencies
+All external and internal dependencies must be explicitly declared and managed. The project should not rely on ambient or transitive dependencies. This ensures reproducibility and isolates the project from upstream changes.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Continuous Integration and Delivery (CI/CD)
+All code changes must be integrated into the main branch continuously. Each integration must be verified by an automated build and test sequence. The main branch should always be in a deployable state.
 
-### [PRINCIPLE_6_NAME]
+## Development Workflow
 
+All work is tracked via issues or tickets. No code is committed directly to the main branch; all changes must be submitted via Pull Requests (PRs). Each PR must be linked to a tracking item.
 
-[PRINCIPLE__DESCRIPTION]
+## Code Quality and Reviews
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Every PR requires at least one approving review from a qualified peer. Reviews must focus on adherence to the constitution, code clarity, correctness, and test coverage. Automated linting, static analysis, and vulnerability scanning must pass before a PR can be merged.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution is the highest authority on engineering practices for this project. All development artifacts, including code, documentation, and infrastructure, must comply with it.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Amendments to this document must be proposed via a Pull Request and require approval from the project lead(s). The version number must be incremented according to the semantic versioning rules based on the impact of the change.
+
+**Version**: 1.0.0 | **Ratified**: 2025-12-09 | **Last Amended**: 2025-12-09

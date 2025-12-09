@@ -80,6 +80,7 @@
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
   Fill them out with the right functional requirements.
+  Ensure requirements align with the project constitution (e.g., simplicity, API design).
 -->
 
 ### Functional Requirements
