@@ -31,11 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- **I. Simplicity and Clarity**: Is the proposed solution the simplest possible? Is there any premature optimization or speculative functionality?
-- **II. Test-Driven Development**: Does the plan account for writing tests *before* implementation? Are all requirements mapped to test cases?
-- **III. Clear and Versioned APIs**: Are the boundaries (APIs) of this feature clearly defined? Is there a versioning strategy if this modifies an existing API?
-- **IV. Explicit Dependencies**: Are all new external or internal dependencies identified and justified?
-- **V. Continuous Integration and Delivery**: Does the plan include steps for automated testing and integration into the main branch?
+- [ ] **I. Library-First**: Does the proposed solution start as a standalone library?
+- [ ] **II. CLI Interface**: Does every library expose its functionality via a CLI?
+- [ ] **III. Test-First (NON-NEGOTIABLE)**: Is TDD being followed?
+- [ ] **IV. Integration Testing**: Are integration tests included for new contracts, contract changes, inter-service communication, and shared schemas?
+- [ ] **V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity**: Are logging, versioning, and simplicity being considered?
 
 ## Project Structure
 
