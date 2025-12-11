@@ -31,11 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- [ ] **I. Library-First**: Does the proposed solution start as a standalone library?
-- [ ] **II. CLI Interface**: Does every library expose its functionality via a CLI?
-- [ ] **III. Test-First (NON-NEGOTIABLE)**: Is TDD being followed?
-- [ ] **IV. Integration Testing**: Are integration tests included for new contracts, contract changes, inter-service communication, and shared schemas?
-- [ ] **V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity**: Are logging, versioning, and simplicity being considered?
+[Gates determined based on constitution file]
 
 ## Project Structure
 
