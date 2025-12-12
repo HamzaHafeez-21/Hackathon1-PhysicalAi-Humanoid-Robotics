@@ -1,23 +1,71 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
+.heroSection {
+  background-color: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  width: 100%;
+}
 
-.heroBanner {
-  padding: 4rem 0;
+.heroColumnImage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+}
+
+.heroColumnText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
   text-align: center;
-  position: relative;
-  overflow: hidden;
+  height: 70vh;
+}
+
+.heroImage {
+  max-height: 50vh;
+  width: auto;
+  object-fit: contain;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.heroTagline {
+  font-size: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.heroButton {
+  background-color: white;
+  color: black;
+  font-size: 1.25rem;
+  padding: 1rem 2rem;
+  border-radius: 30px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 @media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
+  .heroSection {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
   }
-}
 
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  .heroColumnImage,
+  .heroColumnText {
+    width: 100%;
+    height: auto;
+    padding: 2rem 0;
+  }
 }

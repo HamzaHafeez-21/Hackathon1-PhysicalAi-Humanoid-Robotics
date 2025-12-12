@@ -1,31 +1,33 @@
 import type {ReactNode} from 'react';
-import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
 
-function HomepageHeader() {
-  const {siteConfig} = useDocusaurusContext();
+function HomepageHero() {
   return (
-    <header className={clsx('hero hero--primary', styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
+    <section className={styles.heroSection}>
+      <div className={styles.heroColumnImage}>
+        <img src="/img/Ai.jpeg" alt="AI" className={styles.heroImage} />
+      </div>
+      <div className={styles.heroColumnText}>
+        <Heading as="h1" className={styles.heroTitle}>
+          Physical AI & Humanoid Robotics
         </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
+        <p className={styles.heroTagline}>
+          From Digital Intelligence to Embodied Intelligence
+        </p>
+        <div>
           <Link
-            className="button button--secondary button--lg"
+            className={styles.heroButton}
             to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            Start Learning
           </Link>
         </div>
       </div>
-    </header>
+    </section>
   );
 }
 
@@ -33,11 +35,10 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
-      <HomepageHeader />
+      title={`Home`}
+      description="A textbook on building Physical AI and Humanoid Robotics.">
       <main>
-        <HomepageFeatures />
+        <HomepageHero />
       </main>
     </Layout>
   );
