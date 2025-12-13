@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Physical AI & Humanoid Robotics',
+  title: 'Physical AI & Humanoid Robotics – Hands-On with ROS 2, Gazebo, NVIDIA Isaac, and VLA',
   tagline: 'Bridging the Gap Between Digital Brains and Physical Bodies – Simulate, Control, and Deploy Embodied AI',
   favicon: 'img/favicon.ico',
 

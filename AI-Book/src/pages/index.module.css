@@ -28,8 +28,9 @@
 }
 
 .heroImage {
-  max-height: 50vh;
+  height: 58vh;
   width: auto;
+  max-width: 90%;
   object-fit: contain;
 }
 
